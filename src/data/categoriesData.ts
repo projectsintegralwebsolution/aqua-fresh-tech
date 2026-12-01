@@ -1,0 +1,285 @@
+export interface ProductCategory {
+  id: string;
+  slug: string;
+  name: string;
+  shortDescription: string;
+  description: string;
+  iconName: string;
+  image: string;
+  productCount: string;
+  applications: string[];
+  keyFeatures: string[];
+  benefits?: string[];
+  processSteps?: { step: string; title: string; desc: string }[];
+  technicalSpecs?: { parameter: string; etp: string; stp: string; zld: string }[];
+  faqs?: { question: string; answer: string }[];
+}
+
+export const productCategories: ProductCategory[] = [
+  {
+    id: "industrial-ro-plants",
+    slug: "industrial-ro-plants",
+    name: "Industrial RO Plants",
+    shortDescription: "High-capacity reverse osmosis filtration systems engineered for demanding industrial, chemical, and manufacturing operations.",
+    description: "Aqua Fresh Technology is a premier manufacturer and exporter of Industrial Reverse Osmosis (RO) Plants in Vasai, Mumbai, India. Ranging from 500 LPH to 25,000+ LPH, our systems incorporate cutting-edge TFC spiral wound membranes, stainless steel high-pressure pumps, automatic backwash systems, and digital conductivity monitoring to eliminate dissolved solids, heavy metals, and bacterial contaminants.",
+    iconName: "ShieldAlert",
+    image: "/images/product/ro-plant.jpg",
+    productCount: "7 Models",
+    applications: ["Chemical Processing", "Pharmaceutical Manufacturing", "Automotive & Engineering", "Boiler Feed Water", "Textile Dyeing"],
+    keyFeatures: ["98.5% TDS Reduction", "SS 304 / 316 Skid Structure", "Programmable Logic Automation", "Dry Run Protection Pumps"],
+  },
+  {
+    id: "mineral-water-plants",
+    slug: "mineral-water-plants",
+    name: "Mineral Water Plants",
+    shortDescription: "Complete automated mineral water purification plants complying with national and international BIS / WHO water quality standards.",
+    description: "Designed for commercial packaged water production, our Mineral Water Plants integrate multi-grade sand filtration, activated carbon adsorption, micron cartridge filtration, reverse osmosis, mineral dosing (calcium, magnesium, potassium remineralization), UV sterilization, and ozone disinfection to provide premium quality drinking water.",
+    iconName: "Droplets",
+    image: "/images/product/mineral-water-plant.jpg",
+    productCount: "4 Systems",
+    applications: ["Packaged Water Bottling", "Beverage Production Units", "Mineral Spring Facilities", "Corporate Water Supply"],
+    keyFeatures: ["Mineral Dosing Skid", "Ozone & UV Dual Sterilization", "BIS IS 14543 Compliance", "Food Grade SS 316 Piping"],
+  },
+  {
+    id: "packaged-drinking-water-plants",
+    slug: "packaged-drinking-water-plants",
+    name: "Packaged Drinking Water Plants",
+    shortDescription: "End-to-end turnkey plants for packaged drinking water businesses, from raw water intake to bottle packaging.",
+    description: "Aqua Fresh Technology delivers complete turnkey packaged drinking water plants tailored for commercial entrepreneurs and industrial bottlers across India and export markets. We provide comprehensive water purification setups, testing lab equipment, ISI certification consultancy support, and integrated packaging units.",
+    iconName: "PackageCheck",
+    image: "/images/pro/packaged-drinking-water-plant.jpg",
+    productCount: "5 Solutions",
+    applications: ["Commercial Bottled Water Plants", "Institutional Supply", "Export Grade Bottling Units", "Municipal Water Stations"],
+    keyFeatures: ["Turnkey Project Execution", "Complete ISI Lab Setup", "High Recovery Membrane Design", "Heavy Duty Fabrication"],
+  },
+  {
+    id: "water-treatment-plants",
+    slug: "water-treatment-plants",
+    name: "Water Treatment Plants",
+    shortDescription: "Comprehensive industrial and municipal water clarification, multi-media filtration, and chemical dosing plants.",
+    description: "Our industrial water treatment plants utilize coagulation, flocculation, lamella plate clarification, dual media filtration, and chemical disinfection to treat raw borewell water, surface river water, and municipal supplies for commercial and industrial use.",
+    iconName: "Filter",
+    image: "/images/product/water-treatment-plant2.jpg",
+    productCount: "6 Systems",
+    applications: ["Industrial Estates", "Township Water Supply", "Cooling Tower Make-up", "Food & Beverage Pre-treatment"],
+    keyFeatures: ["Lamella Plate Clarification", "Multi-Media Sand & Carbon Beds", "Automated Valve Clusters", "Continuous Turbidity Reduction"],
+  },
+  {
+    id: "wastewater-treatment-plants",
+    slug: "wastewater-treatment-plants",
+    name: "Wastewater Treatment Plants",
+    shortDescription: "Engineered industrial effluent treatment plants (ETP), sewage treatment plants (STP), and zero liquid discharge (ZLD) systems complying with CPCB & SPCB norms.",
+    description: "Aqua Fresh Technology is an ISO 9001:2015 certified manufacturer, exporter, and turnkey engineering contractor of Industrial Wastewater Treatment Plants based in Vasai, Mumbai (Maharashtra). We design, manufacture, and commission heavy-duty Effluent Treatment Plants (ETP), Commercial & Industrial Sewage Treatment Plants (STP), and Zero Liquid Discharge (ZLD) systems. Our treatment facilities utilize robust physico-chemical coagulation, high-rate lamella clarifiers, Moving Bed Biofilm Reactor (MBBR) biological digestion, multi-media filtration, and sludge dewatering filter presses to eliminate toxic contaminants, heavy metals, oil & grease, BOD, and COD. Engineered for demanding manufacturing units, industrial estates, and commercial campuses, our systems guarantee compliance with strict pollution control board discharge standards while maximizing water recycling.",
+    iconName: "Recycle",
+    image: "/images/product/wastewater-treatment-plant.webp",
+    productCount: "3 Systems",
+    applications: [
+      "Textile & Garment Dyeing Houses",
+      "Chemical Synthesis & Bulk Drug Pharma",
+      "Automobile Wash Bays & Paint Shops",
+      "Food Processing, Dairy & Distilleries",
+      "Commercial IT Parks, Hotels & Townships",
+      "Electroplating & Metal Finishing Units",
+    ],
+    keyFeatures: [
+      "Physico-Chemical & Biological Treatment Stages",
+      "High-Efficiency Lamella Tube Settler Clarification",
+      "MBBR / SBR Technology for Odourless Operation",
+      "Recessed Plate Sludge Dewatering Filter Press",
+      "Up to 90%+ COD and BOD Reduction Efficiency",
+      "Tertiary Sand & Carbon Polishing for Water Reuse",
+      "Zero Liquid Discharge (ZLD) Membrane & Evaporator Integration",
+      "Automated PLC Control Panel with Dry-Run Safety",
+    ],
+    benefits: [
+      "100% Regulatory Compliance: Conforms strictly with SPCB & CPCB industrial environmental discharge norms.",
+      "Substantial Water Cost Savings: Recovers high-quality treated water for gardening, toilet flushing, and cooling towers.",
+      "Compact Footprint: High-rate lamella settlers and MBBR media save up to 50% ground area compared to conventional RCC tanks.",
+      "Odourless & Quiet Operation: Advanced diffused aeration prevents anaerobic septic conditions, ideal for commercial basements.",
+      "Durable Construction: Heavy-gauge epoxy-coated MS, FRP, and SS 304 piping resist corrosive acids, alkalis, and chlorides.",
+      "Low Sludge Disposal Costs: Hydraulic filter presses produce dense dry solid cakes with minimum residual moisture.",
+    ],
+    processSteps: [
+      {
+        step: "01",
+        title: "Screening & Equalization",
+        desc: "Mechanical bar screening removes coarse floating solids and debris, followed by coarse-bubble aerated equalization for hydraulic and chemical homogenization.",
+      },
+      {
+        step: "02",
+        title: "Physico-Chemical Coagulation",
+        desc: "Flash mixing and flocculation tanks inject coagulants (alum/PAC) and polyelectrolytes via precision metering pumps to bind colloidal and suspended particles into heavy flocs.",
+      },
+      {
+        step: "03",
+        title: "Lamella Tube Clarification",
+        desc: "Flocculated effluent passes through high-efficiency inclined lamella tube settlers where heavy flocs rapidly settle to the hopper, producing clear supernatant liquid.",
+      },
+      {
+        step: "04",
+        title: "Biological Digestion (MBBR/SBR)",
+        desc: "Fluidized high-surface-area biomedia in the aeration tank fosters aerobic microorganisms that digest dissolved organic matter, slashing BOD and COD levels.",
+      },
+      {
+        step: "05",
+        title: "Tertiary Filtration & Disinfection",
+        desc: "Clarified water undergoes dual-media sand filtration, activated carbon adsorption, and sodium hypochlorite/UV disinfection for clear, pathogen-free reusable water.",
+      },
+      {
+        step: "06",
+        title: "Sludge Dewatering & ZLD Recovery",
+        desc: "Settled sludge is dewatered through a recessed plate filter press into dry solid cakes, while optional RO and thermal evaporators achieve Zero Liquid Discharge.",
+      },
+    ],
+    technicalSpecs: [
+      {
+        parameter: "Primary Application",
+        etp: "Industrial Trade Effluents",
+        stp: "Domestic & Commercial Sewage",
+        zld: "Complete Effluent Recycling",
+      },
+      {
+        parameter: "Standard Capacities",
+        etp: "10 KLD to 500+ KLD",
+        stp: "5 KLD to 250+ KLD",
+        zld: "5 KLD to 200+ KLD",
+      },
+      {
+        parameter: "Treatment Technology",
+        etp: "Physico-Chemical + Aeration",
+        stp: "MBBR / SBR Biological",
+        zld: "UF + High Recovery RO + MEE",
+      },
+      {
+        parameter: "BOD Reduction",
+        etp: "Up to 85% - 92%",
+        stp: "Up to 90% - 95% (<10 mg/L)",
+        zld: "Up to 99% Removal",
+      },
+      {
+        parameter: "COD Reduction",
+        etp: "Up to 80% - 90%",
+        stp: "Up to 85% - 90% (<50 mg/L)",
+        zld: "Up to 99% Removal",
+      },
+      {
+        parameter: "TSS Reduction",
+        etp: "< 30 - 50 mg/L",
+        stp: "< 10 mg/L",
+        zld: "Zero Suspended Solids",
+      },
+      {
+        parameter: "Sludge Dewatering",
+        etp: "Recessed Plate Filter Press",
+        stp: "Sludge Drying Beds / Press",
+        zld: "Centrifuge & Filter Press",
+      },
+      {
+        parameter: "Treated Water Quality",
+        etp: "SPCB Discharge / Flushing",
+        stp: "Gardening / HVAC Cooling",
+        zld: "High-Purity Process Reuse",
+      },
+      {
+        parameter: "Construction Material",
+        etp: "Epoxy MS / FRP / RCC",
+        stp: "Packaged MS / FRP / RCC",
+        zld: "SS 316L / Titanium / FRP",
+      },
+    ],
+    faqs: [
+      {
+        question: "What is the difference between an ETP and an STP?",
+        answer: "An Effluent Treatment Plant (ETP) treats chemical-laden, high-COD/BOD industrial wastewater originating from manufacturing and processing activities. A Sewage Treatment Plant (STP) treats domestic sanitary wastewater generated from toilets, washrooms, canteens, and residential quarters.",
+      },
+      {
+        question: "How does Aqua Fresh Technology ensure compliance with SPCB and CPCB norms?",
+        answer: "Every plant is custom-designed based on actual laboratory analysis of your raw effluent. We integrate multiple treatment barriers—physico-chemical, biological, and tertiary filtration—to guarantee that treated parameters consistently remain within statutory discharge thresholds.",
+      },
+      {
+        question: "Can treated wastewater be recycled for factory use?",
+        answer: "Yes. Treated sewage from our STPs is widely reused for landscape irrigation, toilet flushing, and cooling towers. For industrial ETPs, adding ultrafiltration and reverse osmosis enables up to 80-95% water recovery for process reuse.",
+      },
+      {
+        question: "What maintenance is required for an industrial wastewater treatment plant?",
+        answer: "Regular maintenance involves monitoring chemical dosing levels, daily dewatering of sludge via the filter press, weekly backwashing of pressure sand and carbon filters, and routine lubrication of non-clog pumps and roots blowers.",
+      },
+      {
+        question: "Do you supply prefabricated or containerized wastewater treatment plants?",
+        answer: "Yes, Aqua Fresh Technology manufactures prefabricated, skid-mounted, and containerized ETP and STP systems from 5 KLD to 50 KLD for quick deployment with minimal civil work on site.",
+      },
+    ],
+  },
+  {
+    id: "water-softening-plants",
+    slug: "water-softening-plants",
+    name: "Water Softening Plants",
+    shortDescription: "High-efficiency ion exchange water softeners that eliminate calcium and magnesium hardness to prevent scaling in boilers and cooling towers.",
+    description: "Aqua Fresh Technology manufactures industrial and commercial water softening plants utilizing strong acid cation resin (Na+ form) in food-grade FRP and MS-FRP vessels. Ideal for boiler feed water, cooling towers, commercial laundries, and hotels, our softeners effectively prevent scale accumulation and equipment burnout.",
+    iconName: "Layers",
+    image: "/images/pro/water-softener-plant.jpg",
+    productCount: "4 Models",
+    applications: ["Steam Boiler Feed", "Cooling Towers & Heat Exchangers", "Hotels & Commercial Laundries", "Textile Processing Units"],
+    keyFeatures: ["High-Capacity Resin Bed", "Multi-Port Valve Automation", "Corrosion Resistant FRP Vessels", "Brine Tank Auto-Recharge"],
+  },
+  {
+    id: "demineralisation-plants",
+    slug: "demineralisation-plants",
+    name: "Demineralisation (DM) Plants",
+    shortDescription: "Two-bed and mixed-bed ion-exchange DM water plants producing ultra-pure, zero-conductivity water for laboratory, pharma, and power sectors.",
+    description: "Demineralisation (DM) Plants by Aqua Fresh Technology use two-stage cation and anion exchange resins, often complemented by a mixed bed polisher, to eliminate nearly 100% of dissolved ionic mineral salts. Engineered to achieve electrical conductivity below 0.5 µS/cm and neutral pH.",
+    iconName: "Sparkles",
+    image: "/images/pro/dm-plant.jpg",
+    productCount: "3 Systems",
+    applications: ["Thermal Power Plants", "Pharmaceutical Formulations", "Battery Manufacturing", "Chemical Synthesis", "Electroplating"],
+    keyFeatures: ["Dual Bed + Mixed Bed Options", "Conductivity < 1 µS/cm", "Degasser Tower Integration", "Acid/Alkali Regeneration Skid"],
+  },
+  {
+    id: "commercial-ro-systems",
+    slug: "commercial-ro-systems",
+    name: "Commercial & Institutional RO Systems",
+    shortDescription: "Compact, robust RO systems designed for hospitals, educational institutions, hotels, and corporate offices.",
+    description: "Specifically engineered for continuous duty in institutions, IT parks, hospitality chains, and healthcare centers, our commercial RO units range from 100 LPH to 1,000 LPH with quiet operation, low footprint, and stainless steel housing.",
+    iconName: "Building2",
+    image: "/images/pro/100-lph-ro-plant.jpg",
+    productCount: "3 Models",
+    applications: ["Hospitals & Medical Centers", "Corporate Cafeterias & Offices", "Universities & Schools", "Resorts & Hotels"],
+    keyFeatures: ["Compact Space Footprint", "Low Noise Operation", "Food Grade SS 304 Framework", "Easy Maintenance Access"],
+  },
+  {
+    id: "bottling-plants",
+    slug: "bottling-plants",
+    name: "Mineral Water Bottling Plants",
+    shortDescription: "Integrated high-speed bottle rinsing, filling, capping, and labelling lines for mineral water packaging businesses.",
+    description: "Our mineral water bottling plants integrate directly with RO purification lines to deliver synchronized, high-speed hygienic bottling. Built entirely from SS 304 / SS 316, the system handles bottles from 200 ml to 2,000 ml with zero human touch.",
+    iconName: "Milk",
+    image: "/images/pro/botling-plant-with-ro.jpg",
+    productCount: "4 Configurations",
+    applications: ["Packaged Drinking Water Units", "Flavoured Water Bottling", "Beverage Packing Lines", "Contract Packaging"],
+    keyFeatures: ["Rinser-Filler-Capper Monoblock", "No Bottle No Fill Sensor", "SS 316 Contact Parts", "Hygienic Clean Room Design"],
+  },
+  {
+    id: "filling-machines",
+    slug: "filling-machines",
+    name: "Bottle & Jar Filling Machines",
+    shortDescription: "Automatic bottle filling machines, 20-litre jar washing and capping units, and rotary blow moulding machines.",
+    description: "Precision packaging machinery manufactured by Aqua Fresh Technology, including rotary 3-in-1 bottle filling machines, semi-automatic & fully automatic 20-litre bubble top jar washing-filling-capping systems, and semi-automatic PET bottle blow moulding machines.",
+    iconName: "Cog",
+    image: "/images/product/bottle-filling-machine.jpg",
+    productCount: "5 Machines",
+    applications: ["20-Litre Jar Bottling Units", "Small Bottle Filling (250ml - 2L)", "PET Bottle Manufacturing", "Juice & Liquid Packaging"],
+    keyFeatures: ["High Filling Accuracy ±1%", "Pneumatic Capping Torque Control", "Ozone Sterilized Rinse Stage", "PLC Touchscreen Control"],
+  },
+  {
+    id: "turnkey-water-projects",
+    slug: "turnkey-water-projects",
+    name: "Turnkey Water Projects",
+    shortDescription: "Complete end-to-end plant setup including architectural layout, plant engineering, machinery, testing labs, and licensing support.",
+    description: "Aqua Fresh Technology takes pride in being one of India's trusted turnkey project contractors for packaged drinking water and industrial water plants. We support entrepreneurs from initial water testing and soil feasibility through machinery manufacturing, civil layout planning, electrical cabling, ISI/BIS laboratory setup, and staff technical training.",
+    iconName: "Briefcase",
+    image: "/images/pro/turnkey-project.jpg",
+    productCount: "Turnkey Service",
+    applications: ["New Packaged Water Ventures", "Export Bottling Factories", "Industrial Park Water Utilities", "Bulk Water Production"],
+    keyFeatures: ["Concept-to-Commissioning Execution", "BIS IS 14543/13428 Lab Equipment", "Civil & Electrical Consultation", "On-site Operator Training"],
+  },
+];
