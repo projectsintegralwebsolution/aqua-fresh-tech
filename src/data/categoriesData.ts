@@ -49,7 +49,7 @@ export const productCategories: ProductCategory[] = [
     iconName: "PackageCheck",
     image: "/images/products/fully-stainless-steel-ro-plant.webp",
     productCount: "5 Solutions",
-    applications: ["Commercial Bottled Water Plants", "Institutional Supply", "Export Grade Bottling Units", "Municipal Water Stations"],
+    applications: ["Commercial Bottled Water Plants", "Industrial Supply", "Export Grade Bottling Units", "Municipal Water Stations"],
     keyFeatures: ["Turnkey Project Execution", "Complete ISI Lab Setup", "High Recovery Membrane Design", "Heavy Duty Fabrication"],
   },
   {
@@ -237,7 +237,7 @@ export const productCategories: ProductCategory[] = [
   {
     id: "commercial-ro-systems",
     slug: "commercial-ro-systems",
-    name: "Commercial & Institutional RO Systems",
+    name: "Commercial & Industrial RO Systems",
     shortDescription: "Compact, robust RO systems designed for hospitals, educational institutions, hotels, and corporate offices.",
     description: "Specifically engineered for continuous duty in institutions, IT parks, hospitality chains, and healthcare centers, our commercial RO units range from 100 LPH to 1,000 LPH with quiet operation, low footprint, and stainless steel housing.",
     iconName: "Building2",

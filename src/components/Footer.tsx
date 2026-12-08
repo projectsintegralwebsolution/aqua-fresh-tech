@@ -291,7 +291,7 @@ export default function Footer() {
                   className="group flex items-center gap-1.5 text-slate-300 hover:text-cyan-400 transition-colors"
                 >
                   <ChevronRight className="w-3 h-3 text-slate-500 group-hover:text-cyan-400 group-hover:translate-x-0.5 transition-all" />
-                  <span>Commercial &amp; Institutional RO Systems</span>
+                  <span>Commercial &amp; Industrial RO Systems</span>
                 </Link>
               </li>
             </ul>

@@ -229,7 +229,7 @@ export const productsData: ProductItem[] = [
     image: "/images/products/automatic-ro-water-treatment-plant.webp",
     gallery: ["/images/products/automatic-ro-water-treatment-plant.webp", "/images/products/commercial-ro-plant-diagram.webp"],
     shortDescription: "Mid-tier industrial reverse osmosis system offering the ideal balance between capital investment and reliable water purification output.",
-    fullDescription: "The 750 LPH Industrial RO Plant is designed specifically for small-to-medium factories, institutional campuses, large residential complexes, and rural drinking water schemes. Fabricated with precision engineering in our Vasai manufacturing unit, it delivers consistent TDS reduction and bacteriological safety with minimal power usage.",
+    fullDescription: "The 750 LPH Industrial RO Plant is designed specifically for small-to-medium factories, industrial campuses, large residential complexes, and rural drinking water schemes. Fabricated with precision engineering in our Vasai manufacturing unit, it delivers consistent TDS reduction and bacteriological safety with minimal power usage.",
     features: [
       "Sturdy powder-coated or stainless-steel skid framework",
       "Reliable vertical multistage booster pump",
@@ -267,7 +267,7 @@ export const productsData: ProductItem[] = [
     image: "/images/products/automatic-ro-water-treatment-plant.webp",
     gallery: ["/images/products/automatic-ro-water-treatment-plant.webp", "/images/products/fully-stainless-steel-ro-plant.webp"],
     shortDescription: "Compact 500 LPH reverse osmosis plant ideal for clinics, bakeries, ice factories, and small industrial workshops.",
-    fullDescription: "A durable and compact reverse osmosis solution that fits into confined utility rooms while providing continuous pure water for delicate equipment, commercial ice production, and institutional drinking needs.",
+    fullDescription: "A durable and compact reverse osmosis solution that fits into confined utility rooms while providing continuous pure water for delicate equipment, commercial ice production, and industrial drinking needs.",
     features: [
       "Compact footprint: requires only 6x4 feet floor space",
       "Dual 4040 industrial membranes",
@@ -644,7 +644,7 @@ export const productsData: ProductItem[] = [
       "Air Pressure": "0.6 to 0.8 MPa",
     },
     workingPrinciple: "Jars are loaded on an infeed conveyor, inverted inside the washing tunnel where multiple high-pressure spray jets clean interior and exterior surfaces, righted onto the filling station, filled to 20 litres, and capped under a pneumatic pressing cylinder.",
-    applications: ["Commercial 20-litre jar water delivery companies", "Institutional bulk water stations"],
+    applications: ["Commercial 20-litre jar water delivery companies", "Industrial bulk water stations"],
     benefits: ["Saves enormous manual labour", "High hygiene standards with chemical and ozone sanitization", "Accurate 20-litre fill levels prevent under/overfilling"],
     industriesServed: ["Packaged Drinking Water", "Commercial Water Distributorships"],
     maintenanceInfo: "Regular inspection of spray nozzles and cleaning of detergent reservoir tanks.",
