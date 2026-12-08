@@ -3,6 +3,7 @@ import Link from "next/link";
 import PageBanner from "@/components/PageBanner";
 import QuoteButton from "@/components/QuoteButton";
 import { solutionsData } from "@/data/solutionsData";
+import { isIsolatedProductImage } from "@/lib/imageFit";
 import {
   ShieldCheck,
   CheckCircle2,
@@ -54,11 +55,17 @@ export default function SolutionsPage() {
                     isReversed ? "lg:order-2" : "lg:order-1"
                   }`}
                 >
-                  <div className="relative rounded-3xl overflow-hidden shadow-xl border-4 border-white bg-slate-100">
+                  <div
+                    className={`relative rounded-3xl overflow-hidden shadow-xl border-4 border-white ${
+                      isIsolatedProductImage(sol.image) ? "bg-white p-4" : "bg-slate-100"
+                    }`}
+                  >
                     <img
                       src={sol.image}
                       alt={sol.title}
-                      className="w-full h-[380px] object-cover"
+                      className={`w-full h-[380px] ${
+                        isIsolatedProductImage(sol.image) ? "object-contain" : "object-cover"
+                      }`}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-navy-950/70 via-transparent to-transparent"></div>
                     <div className="absolute bottom-4 left-4 right-4 text-white p-3 rounded-xl bg-white/10 backdrop-blur-md border border-white/20">

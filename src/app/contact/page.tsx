@@ -18,7 +18,7 @@ import {
 export const metadata = {
   title: "Contact Aqua Fresh Technology | Vasai, Mumbai Factory & Office",
   description:
-    "Contact Aqua Fresh Technology for industrial RO plants, water softening, and mineral water bottling systems. Call +91 9892788778 or visit our works in Vasai East, Mumbai.",
+    "Contact Aqua Fresh Technology for industrial RO plants, water softening, and mineral water bottling systems. Call 7738157541 or visit our works in Vasai East, Mumbai.",
 };
 
 export default function ContactPage() {
@@ -73,17 +73,21 @@ export default function ContactPage() {
                     <div className="mt-1 space-y-0.5 text-sm font-semibold text-slate-800">
                       <div>
                         <a href={`tel:${companyInfo.phones.primary.replace(/\s+/g, "")}`} className="hover:text-aqua-600 transition-colors">
-                          {companyInfo.phones.primary} (Primary Desk)
+                          {companyInfo.phones.primary}
                         </a>
                       </div>
-                      <div>
-                        <a href={`tel:${companyInfo.phones.sales.replace(/\s+/g, "")}`} className="hover:text-aqua-600 transition-colors">
-                          {companyInfo.phones.sales} (Sales & Sizing)
-                        </a>
-                      </div>
-                      <div className="text-xs text-slate-500 font-normal">
-                        Support Hotline: {companyInfo.phones.support}
-                      </div>
+                      {companyInfo.phones.sales && companyInfo.phones.sales !== companyInfo.phones.primary && (
+                        <div>
+                          <a href={`tel:${companyInfo.phones.sales.replace(/\s+/g, "")}`} className="hover:text-aqua-600 transition-colors">
+                            {companyInfo.phones.sales} (Sales & Sizing)
+                          </a>
+                        </div>
+                      )}
+                      {companyInfo.phones.support && companyInfo.phones.support !== companyInfo.phones.primary && (
+                        <div className="text-xs text-slate-500 font-normal">
+                          Support Hotline: {companyInfo.phones.support}
+                        </div>
+                      )}
                     </div>
                   </div>
                 </div>
@@ -103,11 +107,13 @@ export default function ContactPage() {
                           {companyInfo.emails.primary}
                         </a>
                       </div>
-                      <div>
-                        <a href={`mailto:${companyInfo.emails.support}`} className="hover:text-emerald-600 transition-colors text-xs text-slate-500">
-                          {companyInfo.emails.support}
-                        </a>
-                      </div>
+                      {companyInfo.emails.support && companyInfo.emails.support !== companyInfo.emails.primary && (
+                        <div>
+                          <a href={`mailto:${companyInfo.emails.support}`} className="hover:text-emerald-600 transition-colors text-xs text-slate-500">
+                            {companyInfo.emails.support}
+                          </a>
+                        </div>
+                      )}
                     </div>
                   </div>
                 </div>

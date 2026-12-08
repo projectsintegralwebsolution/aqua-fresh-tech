@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { productCategories } from "@/data/categoriesData";
+import { isIsolatedProductImage } from "@/lib/imageFit";
 import { useQuoteModal } from "@/context/QuoteModalContext";
 import {
   ShieldAlert,
@@ -61,11 +62,17 @@ export default function ProductCategoriesGrid() {
             >
               <div>
                 {/* Real Product Image */}
-                <div className="relative h-60 w-full bg-slate-100 overflow-hidden">
+                <div
+                  className={`relative h-60 w-full overflow-hidden ${
+                    isIsolatedProductImage(cat.image) ? "bg-white p-3" : "bg-slate-100"
+                  }`}
+                >
                   <img
                     src={cat.image}
                     alt={cat.name}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className={`w-full h-full ${
+                      isIsolatedProductImage(cat.image) ? "object-contain" : "object-cover"
+                    } group-hover:scale-105 transition-transform duration-500`}
                     loading="lazy"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-navy-950/60 via-transparent to-transparent"></div>

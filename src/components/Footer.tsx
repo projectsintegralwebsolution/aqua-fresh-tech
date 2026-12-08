@@ -134,22 +134,14 @@ export default function Footer() {
           {/* COLUMN 1: Company Information (lg:col-span-4)                         */}
           {/* --------------------------------------------------------------------- */}
           <div className="lg:col-span-4 space-y-4">
-            {/* Logo + Company Name & Tagline */}
-            <div className="flex items-center gap-3.5">
-              <div className="bg-white p-2 rounded-2xl shadow-md border border-white/20 flex-shrink-0 flex items-center justify-center">
+            {/* Official Company Logo */}
+            <div className="flex items-center">
+              <div className="bg-white px-4 py-2.5 rounded-2xl shadow-md border border-white/20 inline-flex items-center justify-center">
                 <img
                   src="/images/aqualogo.png"
-                  alt="Aqua Fresh Technology Logo"
-                  className="h-[54px] w-auto object-contain"
+                  alt="Aqua Fresh Technology - Total Water Solutions"
+                  className="h-[70px] sm:h-[74px] w-auto object-contain drop-shadow-[0_1px_2px_rgba(7,18,36,0.10)]"
                 />
-              </div>
-              <div>
-                <h3 className="text-lg font-extrabold text-white tracking-wide leading-tight">
-                  Aqua Fresh Technology
-                </h3>
-                <p className="text-xs font-semibold text-cyan-400 tracking-wide mt-0.5">
-                  Pure Water. Engineered Excellence.
-                </p>
               </div>
             </div>
 
@@ -447,19 +439,11 @@ export default function Footer() {
               {/* Phone & Email Links */}
               <div className="pt-2 space-y-1.5 border-t border-white/10 text-xs">
                 <a
-                  href="tel:+919892788778"
+                  href="tel:7738157541"
                   className="flex items-center gap-2 text-slate-300 hover:text-cyan-400 transition-colors"
                 >
                   <Phone className="w-3.5 h-3.5 text-cyan-400 flex-shrink-0" />
-                  <span>+91 9892788778 / +91 9860286071</span>
-                </a>
-
-                <a
-                  href="mailto:info@aquafreshtech.com"
-                  className="flex items-center gap-2 text-slate-300 hover:text-cyan-400 transition-colors"
-                >
-                  <Mail className="w-3.5 h-3.5 text-cyan-400 flex-shrink-0" />
-                  <span>info@aquafreshtech.com</span>
+                  <span>7738157541</span>
                 </a>
 
                 <a
@@ -492,7 +476,7 @@ export default function Footer() {
           <div className="flex items-center gap-2">
             {/* WhatsApp */}
             <a
-              href="https://wa.me/919892788778"
+              href="https://wa.me/917738157541"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="WhatsApp"

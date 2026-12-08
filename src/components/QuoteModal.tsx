@@ -200,7 +200,7 @@ export default function QuoteModal() {
       }
     } catch (err) {
       setStatus("error");
-      setErrorMessage("Network connection error. Please contact us directly at +91 9892788778.");
+      setErrorMessage("Network connection error. Please contact us directly at 7738157541.");
     }
   };
 

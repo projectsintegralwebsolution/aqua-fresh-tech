@@ -104,7 +104,7 @@ export default function EnquiryForm({
       }
     } catch (err) {
       setStatus("error");
-      setErrorMessage("Network error occurred. Please contact us directly at info@aquafreshtech.com.");
+      setErrorMessage("Network error occurred. Please contact us directly at aftvasai@gmail.com.");
     }
   };
 
@@ -138,7 +138,7 @@ export default function EnquiryForm({
             Thank you, <span className="font-semibold">{formData.fullName}</span>. Our senior water treatment engineering team in Vasai will review your requirements and reach out within 24 hours with technical specifications and an official quotation.
           </p>
           <div className="pt-2 text-xs text-emerald-600">
-            Need urgent assistance? Call us directly at <span className="font-bold">+91 9892788778</span>.
+            Need urgent assistance? Call us directly at <a href="tel:7738157541" className="font-bold hover:underline">7738157541</a>.
           </div>
           <button
             onClick={() => {

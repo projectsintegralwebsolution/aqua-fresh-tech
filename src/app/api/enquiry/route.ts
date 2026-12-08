@@ -41,7 +41,7 @@ export async function POST(request: Request) {
       capacityRequired: capacityRequired || "Not specified",
       projectLocation: projectLocation || "Not specified",
       message: message || "No extra message provided",
-      destinationEmail: process.env.ENQUIRY_NOTIFICATION_EMAIL || "info@aquafreshtech.com",
+      destinationEmail: process.env.ENQUIRY_NOTIFICATION_EMAIL || "aftvasai@gmail.com",
     };
 
     // Log the enquiry on the server terminal

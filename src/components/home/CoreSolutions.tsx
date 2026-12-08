@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { solutionsData } from "@/data/solutionsData";
+import { isIsolatedProductImage } from "@/lib/imageFit";
 import {
   CheckCircle2,
   ArrowRight,
@@ -56,11 +57,17 @@ export default function CoreSolutions() {
                   </span>
                 </div>
 
-                <div className="h-44 w-full rounded-2xl overflow-hidden bg-slate-200">
+                <div
+                  className={`h-44 w-full rounded-2xl overflow-hidden ${
+                    isIsolatedProductImage(sol.image) ? "bg-white p-2 border border-slate-100" : "bg-slate-200"
+                  }`}
+                >
                   <img
                     src={sol.image}
                     alt={sol.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className={`w-full h-full ${
+                      isIsolatedProductImage(sol.image) ? "object-contain" : "object-cover"
+                    } group-hover:scale-105 transition-transform duration-500`}
                     loading="lazy"
                   />
                 </div>

@@ -113,21 +113,13 @@ export default function Header() {
         <div className="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between gap-2 xl:gap-4">
             {/* Company Logo */}
-            <Link href="/" className="flex items-center gap-3 xl:gap-3.5 group flex-shrink-0">
-              <div className="relative h-[62px] sm:h-[66px] w-auto flex items-center justify-center flex-shrink-0">
+            <Link href="/" className="flex items-center group flex-shrink-0 py-0.5 pr-1">
+              <div className="relative h-[64px] sm:h-[70px] lg:h-[72px] w-auto flex items-center justify-center flex-shrink-0">
                 <img
                   src="/images/aqualogo.png"
-                  alt="Aqua Fresh Technology Logo"
-                  className="h-[62px] sm:h-[66px] w-auto max-w-[115px] object-contain transition-transform group-hover:scale-102"
+                  alt="Aqua Fresh Technology - Total Water Solutions"
+                  className="h-[64px] sm:h-[70px] lg:h-[72px] w-auto object-contain drop-shadow-[0_1px_2px_rgba(7,18,36,0.12)] transition-transform group-hover:scale-102"
                 />
-              </div>
-              <div className="hidden sm:block border-l border-slate-200 pl-3 xl:pl-3.5">
-                <span className="block text-xs font-bold uppercase tracking-wider text-navy-850 whitespace-nowrap">
-                  Aqua Fresh Technology
-                </span>
-                <span className="block text-[11px] text-slate-500 font-medium whitespace-nowrap hidden xl:block">
-                  Industrial Water Treatment Plants
-                </span>
               </div>
             </Link>
 
@@ -222,21 +214,13 @@ export default function Header() {
         >
           <div className="bg-white w-full max-h-[85vh] overflow-y-auto border-b border-slate-200 shadow-2xl p-5 space-y-4">
             {/* Mobile Nav Brand Header with Logo */}
-            <div className="flex items-center gap-3 pb-3 border-b border-slate-100">
-              <div className="relative h-[60px] w-auto flex items-center justify-center">
+            <div className="flex items-center pb-3 border-b border-slate-100">
+              <div className="relative h-[66px] w-auto flex items-center justify-center">
                 <img
                   src="/images/aqualogo.png"
-                  alt="Aqua Fresh Technology Logo"
-                  className="h-[60px] w-auto object-contain"
+                  alt="Aqua Fresh Technology - Total Water Solutions"
+                  className="h-[66px] w-auto object-contain drop-shadow-[0_1px_2px_rgba(7,18,36,0.12)]"
                 />
-              </div>
-              <div className="border-l border-slate-200 pl-3">
-                <span className="block text-xs font-bold uppercase tracking-wider text-navy-850">
-                  Aqua Fresh Technology
-                </span>
-                <span className="block text-[11px] text-slate-500 font-medium">
-                  Industrial Water Treatment Plants
-                </span>
               </div>
             </div>
 

@@ -7,6 +7,7 @@ import QuoteButton from "@/components/QuoteButton";
 import ProductWhatsAppButton from "@/components/ProductWhatsAppButton";
 import ProductEnquiryCta from "@/components/ProductEnquiryCta";
 import { productsData } from "@/data/productsData";
+import { isIsolatedProductImage } from "@/lib/imageFit";
 import {
   ShieldCheck,
   CheckCircle2,
@@ -133,11 +134,17 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             {/* 4. High-Quality Product Image Gallery */}
             <div className="lg:col-span-5 space-y-4">
-              <div className="rounded-3xl overflow-hidden bg-slate-100 border border-slate-200/90 shadow-lg">
+              <div
+                className={`rounded-3xl overflow-hidden border border-slate-200/90 shadow-lg ${
+                  isIsolatedProductImage(product.image) ? "bg-white p-4" : "bg-slate-100"
+                }`}
+              >
                 <img
                   src={product.image}
                   alt={product.name}
-                  className="w-full h-[420px] object-cover object-center"
+                  className={`w-full h-[420px] object-center ${
+                    isIsolatedProductImage(product.image) ? "object-contain" : "object-cover"
+                  }`}
                 />
               </div>
 
@@ -147,12 +154,16 @@ export default function ProductDetailPage({ params }: ProductPageProps) {
                   {product.gallery.map((img, i) => (
                     <div
                       key={i}
-                      className="rounded-xl overflow-hidden border border-slate-200 bg-slate-50 h-24"
+                      className={`rounded-xl overflow-hidden border border-slate-200 h-24 ${
+                        isIsolatedProductImage(img) ? "bg-white p-1.5" : "bg-slate-50"
+                      }`}
                     >
                       <img
                         src={img}
                         alt={`${product.name} view ${i + 1}`}
-                        className="w-full h-full object-cover"
+                        className={`w-full h-full ${
+                          isIsolatedProductImage(img) ? "object-contain" : "object-cover"
+                        }`}
                       />
                     </div>
                   ))}

@@ -2,29 +2,29 @@ export const companyInfo = {
   name: "Aqua Fresh Technology",
   legalName: "Aqua Fresh Technology India",
   tagline: "Advanced Water Treatment Solutions for a Better Tomorrow",
-  foundedYear: 2010,
-  yearsOfExperience: "15+",
+  foundedYear: 2006,
+  yearsOfExperience: "20+",
   plantsInstalled: "500+",
   clientsServed: "350+",
   exportCountries: "12+",
   isoCertified: "ISO 9001:2015 Certified",
 
   emails: {
-    primary: "info@aquafreshtech.com",
-    sales: "info@aquafreshtech.co.in",
+    primary: "aftvasai@gmail.com",
+    sales: "aftvasai@gmail.com",
     support: "aftvasai@gmail.com",
   },
 
   phones: {
-    primary: "+91 9892788778",
-    sales: "+91 9860286071",
-    support: "+91 7738157541",
-    callOnly: "+91 9892788778",
+    primary: "7738157541",
+    sales: "7738157541",
+    support: "7738157541",
+    callOnly: "7738157541",
   },
 
   whatsapp: {
-    number: "919892788778",
-    displayNumber: "+91 98927 88778",
+    number: "917738157541",
+    displayNumber: "7738157541",
     defaultMessage: "Hello Aqua Fresh Technology, I would like to enquire about your industrial water treatment and RO plant solutions.",
   },
 

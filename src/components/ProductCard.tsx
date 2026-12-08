@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { ProductItem } from "@/data/productsData";
+import { isIsolatedProductImage } from "@/lib/imageFit";
 import { useQuoteModal } from "@/context/QuoteModalContext";
 import { ArrowRight, Gauge, CheckCircle2 } from "lucide-react";
 
@@ -16,11 +17,17 @@ export default function ProductCard({ product }: ProductCardProps) {
     <div className="group rounded-2xl bg-white border border-slate-200/90 hover:border-aqua-400/80 shadow-premium hover:shadow-premium-hover transition-all duration-300 flex flex-col justify-between overflow-hidden">
       <div>
         {/* Product Image Container */}
-        <div className="relative h-56 w-full bg-slate-100 overflow-hidden border-b border-slate-100">
+        <div
+          className={`relative h-56 w-full overflow-hidden border-b border-slate-100 ${
+            isIsolatedProductImage(product.image) ? "bg-white p-3" : "bg-slate-100"
+          }`}
+        >
           <img
             src={product.image}
             alt={product.name}
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+            className={`w-full h-full ${
+              isIsolatedProductImage(product.image) ? "object-contain" : "object-cover"
+            } group-hover:scale-105 transition-transform duration-500`}
             loading="lazy"
           />
           <div className="absolute top-3 left-3 bg-navy-900/85 backdrop-blur-xs text-white text-[11px] font-semibold px-2.5 py-1 rounded-full border border-navy-700 flex items-center gap-1.5">

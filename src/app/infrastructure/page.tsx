@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import PageBanner from "@/components/PageBanner";
 import { companyInfo } from "@/data/companyInfo";
+import { isIsolatedProductImage } from "@/lib/imageFit";
 import {
   Factory,
   Wrench,
@@ -31,12 +32,12 @@ export default function InfrastructurePage() {
     {
       title: "Monoblock Bottle & Jar Machinery Assembly",
       desc: "Cleanroom assembly line dedicated to high-speed 3-in-1 rotary bottle rinsing, filling, and capping monoblocks as well as 20-litre bubble top jar packaging systems.",
-      img: "/images/product/bottle-filling-machine.jpg",
+      img: "/images/products/automatic-bottle-filling-line.webp",
     },
     {
       title: "Hydrostatic Pressure Testing & Flow Calibration Bay",
       desc: "Every high-pressure reverse osmosis and demineralisation skid is tested continuously for 24 hours under hydrostatic pressures up to 25 Bar before dispatch.",
-      img: "/images/pro/ro-3000-lph-ss.jpg",
+      img: "/images/products/fully-stainless-steel-ro-plant.webp",
     },
     {
       title: "Electrical Panel Shop & PLC Automation",
@@ -84,11 +85,17 @@ export default function InfrastructurePage() {
                 key={i}
                 className="rounded-3xl bg-slate-50 border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col justify-between"
               >
-                <div className="h-64 sm:h-72 w-full bg-slate-200 overflow-hidden">
+                <div
+                  className={`h-64 sm:h-72 w-full overflow-hidden ${
+                    isIsolatedProductImage(cap.img) ? "bg-white p-3" : "bg-slate-200"
+                  }`}
+                >
                   <img
                     src={cap.img}
                     alt={cap.title}
-                    className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                    className={`w-full h-full ${
+                      isIsolatedProductImage(cap.img) ? "object-contain" : "object-cover"
+                    } hover:scale-105 transition-transform duration-500`}
                   />
                 </div>
                 <div className="p-6 sm:p-8 space-y-2">

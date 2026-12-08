@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import PageBanner from "@/components/PageBanner";
+import { isIsolatedProductImage } from "@/lib/imageFit";
 import { Filter, Eye, Sparkles } from "lucide-react";
 
 interface GalleryItem {
@@ -27,7 +28,7 @@ const galleryItems: GalleryItem[] = [
     title: "Automatic 3000 LPH All-SS RO Plant",
     category: "industrial-ro",
     categoryLabel: "Industrial RO Plants",
-    image: "/images/pro/ro-3000-lph-ss.jpg",
+    image: "/images/products/fully-stainless-steel-ro-plant.webp",
     description: "Fully automated stainless steel skid with high-pressure vertical multistage pump.",
   },
   {
@@ -35,7 +36,7 @@ const galleryItems: GalleryItem[] = [
     title: "Turnkey Mineral Water Bottling Facility",
     category: "installed-projects",
     categoryLabel: "Installed Projects",
-    image: "/images/pro/turnkey-project.jpg",
+    image: "/images/products/industrial-water-treatment-plant.webp",
     description: "Complete concept-to-commissioning packaged drinking water plant in Maharashtra.",
   },
   {
@@ -43,7 +44,7 @@ const galleryItems: GalleryItem[] = [
     title: "1000 LPH Skid Mounted Industrial RO",
     category: "industrial-ro",
     categoryLabel: "Industrial RO Plants",
-    image: "/images/pro/ro-plant-1000-lph.jpg",
+    image: "/images/products/automatic-ro-water-treatment-plant.webp",
     description: "Compact 1000 LPH RO system ready for factory delivery.",
   },
   {
@@ -51,7 +52,7 @@ const galleryItems: GalleryItem[] = [
     title: "Fully Automatic Rotary Bottle RFC Monoblock",
     category: "bottling",
     categoryLabel: "Bottling Machinery",
-    image: "/images/product/bottle-filling-machine.jpg",
+    image: "/images/products/automatic-bottle-filling-line.webp",
     description: "3-in-1 bottle rinsing, pressure filling, and capping machine.",
   },
   {
@@ -67,7 +68,7 @@ const galleryItems: GalleryItem[] = [
     title: "Mineral Water Treatment System with Ozone",
     category: "mineral-water",
     categoryLabel: "Mineral Water Plants",
-    image: "/images/product/mineral-water-plant.jpg",
+    image: "/images/products/mineral-water-plant.webp",
     description: "Multi-barrier mineral water treatment unit with ozonated water buffer tanks.",
   },
   {
@@ -75,7 +76,7 @@ const galleryItems: GalleryItem[] = [
     title: "2000 LPH Industrial Reverse Osmosis Unit",
     category: "industrial-ro",
     categoryLabel: "Industrial RO Plants",
-    image: "/images/pro/ro-2000-lph.jpg",
+    image: "/images/products/commercial-ro-plant-diagram.webp",
     description: "High-recovery 2000 LPH reverse osmosis system with dual-media pre-treatment vessels.",
   },
   {
@@ -83,7 +84,7 @@ const galleryItems: GalleryItem[] = [
     title: "Mineral Water Bottling Line with Integrated RO",
     category: "bottling",
     categoryLabel: "Bottling Machinery",
-    image: "/images/pro/botling-plant-with-ro.jpg",
+    image: "/images/products/automatic-bottle-filling-line.webp",
     description: "Integrated inline packaging setup connecting RO storage directly to the bottling room.",
   },
   {
@@ -91,7 +92,7 @@ const galleryItems: GalleryItem[] = [
     title: "Industrial Water Softener Plant Installation",
     category: "installed-projects",
     categoryLabel: "Installed Projects",
-    image: "/images/pro/water-softener-plant.jpg",
+    image: "/images/products/industrial-water-softener-filtration-plant.webp",
     description: "High-exchange capacity water softening installation for a commercial boiler system.",
   },
   {
@@ -99,7 +100,7 @@ const galleryItems: GalleryItem[] = [
     title: "Demineralisation (DM) Water Plant",
     category: "installed-projects",
     categoryLabel: "Installed Projects",
-    image: "/images/pro/dm-plant.jpg",
+    image: "/images/products/dm-demineralization-plant.webp",
     description: "Two-bed Cation-Anion demineralizer delivering zero conductivity boiler feed water.",
   },
   {
@@ -107,7 +108,7 @@ const galleryItems: GalleryItem[] = [
     title: "Large Scale 25,000 LPH Industrial Plant",
     category: "industrial-ro",
     categoryLabel: "Industrial RO Plants",
-    image: "/images/pro/ro-plant-25000.jpg",
+    image: "/images/products/industrial-water-treatment-plant.webp",
     description: "Heavy-duty multi-stage reverse osmosis plant engineered for mega chemical processing.",
   },
 ];
@@ -181,11 +182,17 @@ export default function GalleryPage() {
                   key={item.id}
                   className="group rounded-3xl bg-white border border-slate-200/90 overflow-hidden shadow-premium hover:shadow-premium-hover transition-all duration-300 flex flex-col justify-between"
                 >
-                  <div className="relative h-64 w-full bg-slate-200 overflow-hidden">
+                  <div
+                    className={`relative h-64 w-full overflow-hidden ${
+                      isIsolatedProductImage(item.image) ? "bg-white p-3" : "bg-slate-200"
+                    }`}
+                  >
                     <img
                       src={item.image}
                       alt={item.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      className={`w-full h-full ${
+                        isIsolatedProductImage(item.image) ? "object-contain" : "object-cover"
+                      } group-hover:scale-105 transition-transform duration-500`}
                       loading="lazy"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-navy-950/70 via-transparent to-transparent"></div>

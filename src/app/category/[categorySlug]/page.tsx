@@ -7,6 +7,7 @@ import QuoteButton from "@/components/QuoteButton";
 import ProductWhatsAppButton from "@/components/ProductWhatsAppButton";
 import ProductEnquiryCta from "@/components/ProductEnquiryCta";
 import { productCategories } from "@/data/categoriesData";
+import { isIsolatedProductImage } from "@/lib/imageFit";
 import { productsData } from "@/data/productsData";
 import { companyInfo } from "@/data/companyInfo";
 import {
@@ -160,11 +161,17 @@ export default function CategoryPage({ params }: CategoryPageProps) {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-100">
+              <div
+                className={`relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white ${
+                  isIsolatedProductImage(category.image) ? "bg-white p-4" : "bg-slate-100"
+                }`}
+              >
                 <img
                   src={category.image}
                   alt={category.name}
-                  className="w-full h-[400px] object-cover"
+                  className={`w-full h-[400px] ${
+                    isIsolatedProductImage(category.image) ? "object-contain" : "object-cover"
+                  }`}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-950/70 via-transparent to-transparent"></div>
                 <div className="absolute bottom-5 left-5 right-5 text-white p-4 rounded-xl bg-white/10 backdrop-blur-md border border-white/20">

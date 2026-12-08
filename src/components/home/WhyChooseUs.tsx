@@ -14,8 +14,8 @@ import {
 const reasons = [
   {
     icon: <Award className="w-6 h-6 text-aqua-600" />,
-    title: "15+ Years Industry Experience",
-    description: "Deep domain knowledge in hydrogeology, membrane chemistry, and industrial filtration since 2010.",
+    title: "20+ Years Industry Experience",
+    description: "Deep domain knowledge in hydrogeology, membrane chemistry, and industrial filtration since 2006.",
   },
   {
     icon: <ShieldCheck className="w-6 h-6 text-aqua-600" />,

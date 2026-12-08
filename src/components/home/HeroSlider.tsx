@@ -75,7 +75,7 @@ const slides = [
     stats: [
       { label: "Capacity Range", value: "500 - 25,000 LPH" },
       { label: "Export Markets", value: "12+ Countries" },
-      { label: "Engineering Heritage", value: "15+ Years" },
+      { label: "Engineering Heritage", value: "20+ Years" },
     ],
     accentGradient: "from-navy-950/85 via-navy-950/50 to-transparent",
     themeColor: "blue",

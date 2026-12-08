@@ -36,7 +36,7 @@ export default function PrivacyPolicyPage() {
 
           <h2 className="text-2xl font-bold text-navy-900 pt-4">4. Contact Information</h2>
           <p>
-            For any inquiries regarding your data or to request deletion, please contact us at <strong className="text-navy-900">info@aquafreshtech.com</strong> or write to our head office: Gala No. 1, Merchant Industrial Estate No. 6, Golani Naka, Vasai East, Palghar - 401208, Maharashtra, India.
+            For any inquiries regarding your data or to request deletion, please contact us at <a href="mailto:aftvasai@gmail.com" className="font-bold text-navy-900 hover:text-aqua-600 transition-colors">aftvasai@gmail.com</a> or write to our head office: Gala No. 1, Merchant Industrial Estate No. 6, Golani Naka, Vasai East, Palghar - 401208, Maharashtra, India.
           </p>
         </div>
       </section>

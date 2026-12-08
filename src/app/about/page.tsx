@@ -19,7 +19,7 @@ import {
 export const metadata = {
   title: "About Aqua Fresh Technology | Water Plant Manufacturer Vasai, Mumbai",
   description:
-    "Learn about Aqua Fresh Technology, founded in 2010. Leading ISO 9001:2015 certified manufacturer of Industrial RO Plants, Mineral Water Plants, and Bottling Systems in Vasai, Mumbai.",
+    "Learn about Aqua Fresh Technology, founded in 2006. Leading ISO 9001:2015 certified manufacturer of Industrial RO Plants, Mineral Water Plants, and Bottling Systems in Vasai, Mumbai.",
 };
 
 export default function AboutPage() {
@@ -28,12 +28,12 @@ export default function AboutPage() {
       {/* Dedicated Page Banner */}
       <PageBanner
         badge="About Our Company"
-        title="Engineering Pure Water Solutions Since 2010"
+        title="Engineering Pure Water Solutions Since 2006"
         subtitle="Aqua Fresh Technology is an ISO 9001:2015 certified manufacturer and exporter dedicated to industrial water purification and turnkey mineral water bottling projects."
         breadcrumbs={[{ label: "About Us" }]}
         theme="navy"
         stats={[
-          { label: "Years Established", value: "15+" },
+          { label: "Years Established", value: "20+" },
           { label: "Plants Commissioned", value: "500+" },
           { label: "Manufacturing Bays", value: "2 Units" },
           { label: "Client Retainage", value: "99%" },

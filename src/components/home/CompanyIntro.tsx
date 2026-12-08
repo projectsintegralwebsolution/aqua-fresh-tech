@@ -49,7 +49,7 @@ export default function CompanyIntro() {
 
             {/* Experience Floating Stamp */}
             <div className="absolute -top-6 -right-6 hidden sm:flex flex-col items-center justify-center w-28 h-28 rounded-2xl bg-navy-900 text-white shadow-xl border-2 border-white ring-8 ring-aqua-500/10">
-              <span className="text-3xl font-black text-aqua-400">15+</span>
+              <span className="text-3xl font-black text-aqua-400">20+</span>
               <span className="text-[10px] font-bold uppercase tracking-wider text-slate-300 text-center px-2">
                 Years Of Purity
               </span>
@@ -72,7 +72,7 @@ export default function CompanyIntro() {
             </p>
 
             <p className="text-slate-600 text-base leading-relaxed">
-              With over 15+ years of dedicated engineering excellence and more than 500+ operational plant installations across India and international markets, our core mission is simple: deliver maximum recovery, minimal chemical consumption, and rock-solid reliability for demanding industrial applications and commercial water bottling businesses.
+              With over 20+ years of dedicated engineering excellence and more than 500+ operational plant installations across India and international markets, our core mission is simple: deliver maximum recovery, minimal chemical consumption, and rock-solid reliability for demanding industrial applications and commercial water bottling businesses.
             </p>
 
             {/* Core Capability Pillars */}

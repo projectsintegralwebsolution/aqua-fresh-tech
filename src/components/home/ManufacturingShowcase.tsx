@@ -1,6 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { companyInfo } from "@/data/companyInfo";
+import { isIsolatedProductImage } from "@/lib/imageFit";
 import {
   Factory,
   Wrench,
@@ -21,13 +22,13 @@ const infrastructureHighlights = [
   {
     title: "Automatic Bottling Machinery Assembly",
     description: "Clean assembly shop for 3-in-1 rotary bottle rinsing, filling, and capping monoblocks, pneumatic jar packaging machines, and conveyor networks.",
-    image: "/images/product/bottle-filling-machine.jpg",
+    image: "/images/products/automatic-bottle-filling-line.webp",
     facility: "Unit 2 - Nallasopara Phata",
   },
   {
     title: "High-Pressure Membrane Testing & Hydro-Testing",
     description: "Every RO and DM skid undergoes rigorous 24-hour hydrostatic pressure testing up to 25 kg/cm² to ensure zero seam leaks and verified flow rates.",
-    image: "/images/pro/ro-3000-lph-ss.jpg",
+    image: "/images/products/fully-stainless-steel-ro-plant.webp",
     facility: "Quality Testing Bay",
   },
   {
@@ -73,11 +74,17 @@ export default function ManufacturingShowcase() {
               key={index}
               className="group rounded-3xl bg-white border border-slate-200/90 overflow-hidden shadow-premium hover:shadow-premium-hover transition-all duration-300 flex flex-col justify-between"
             >
-              <div className="relative h-64 sm:h-72 w-full bg-slate-200 overflow-hidden">
+              <div
+                className={`relative h-64 sm:h-72 w-full overflow-hidden ${
+                  isIsolatedProductImage(item.image) ? "bg-white p-3" : "bg-slate-200"
+                }`}
+              >
                 <img
                   src={item.image}
                   alt={item.title}
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  className={`w-full h-full ${
+                    isIsolatedProductImage(item.image) ? "object-contain" : "object-cover"
+                  } group-hover:scale-105 transition-transform duration-700`}
                   loading="lazy"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-navy-950/75 via-transparent to-transparent"></div>

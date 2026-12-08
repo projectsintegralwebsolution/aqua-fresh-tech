@@ -20,7 +20,7 @@ export const solutionsData: SolutionItem[] = [
     subtitle: "High-Recovery Reverse Osmosis for Critical Manufacturing & Process Water",
     shortDescription: "Custom-engineered reverse osmosis solutions that strip total dissolved solids, hardness, silica, and heavy metals from industrial process water.",
     fullDescription: "Aqua Fresh Technology delivers engineered Industrial Reverse Osmosis (RO) systems tailored for severe industrial water conditions. Whether managing high-salinity borewell water or high-TDS municipal supply, our industrial RO systems deliver high permeate recovery rates of up to 75% while safeguarding membranes with automated chemical antiscalant dosing and automatic flush cycles.",
-    image: "/images/product/ro-plant.jpg",
+    image: "/images/products/automatic-ro-water-treatment-plant.webp",
     features: [
       "Custom membrane configuration (4040 and 8040 spiral wound)",
       "High-pressure vertical stainless-steel pumps with variable frequency control",
@@ -48,7 +48,7 @@ export const solutionsData: SolutionItem[] = [
     subtitle: "Turnkey Mineral Water Processing with Mineral Balancing & Disinfection",
     shortDescription: "Complete automated mineral water plants that purify, fortify, and sterilize natural water to meet international drinking water standards.",
     fullDescription: "From raw source water to crystal-clear mineral water, our production plants balance essential minerals like calcium, magnesium, and potassium through precision dosing skids, followed by sub-micron sterile filtration and dual UV and ozone sterilization for an exceptional, refreshing taste.",
-    image: "/images/product/mineral-water-plant.jpg",
+    image: "/images/products/mineral-water-plant.webp",
     features: [
       "Full compliance with BIS IS 14543 and WHO standards",
       "Sanitary SS 316L liquid-contact piping with tri-clover clamps",
@@ -75,7 +75,7 @@ export const solutionsData: SolutionItem[] = [
     subtitle: "Complete Commercial Bottled Water Plants for Entrepreneurs & Brands",
     shortDescription: "End-to-end commercial solutions for water packaging businesses, including plant engineering, civil layout, and BIS laboratory setup.",
     fullDescription: "Aqua Fresh Technology is a specialized contractor for packaged drinking water plants in India. We assist new business owners with plant sizing, site layout planning, machine fabrication, water piping, electrical control boards, and in-house laboratory setup for testing chemical and bacteriological parameters.",
-    image: "/images/pro/packaged-drinking-water-plant.jpg",
+    image: "/images/products/fully-stainless-steel-ro-plant.webp",
     features: [
       "Complete concept-to-commercialization project execution",
       "High recovery RO membranes reducing waste water generation",
@@ -102,7 +102,7 @@ export const solutionsData: SolutionItem[] = [
     subtitle: "Clarification, Media Filtration & Chemical Dosing for Raw Surface & Well Water",
     shortDescription: "Robust industrial water treatment systems that remove turbidity, suspended solids, iron, and manganese from challenging feed sources.",
     fullDescription: "Our custom water treatment systems utilize lamella plate clarifiers, chemical coagulant dosing, multi-grade sand filters, activated carbon beds, and iron removal filters to convert murky borewell or river water into pristine feed water suitable for industrial processes and boilers.",
-    image: "/images/product/water-treatment-plant2.jpg",
+    image: "/images/products/industrial-water-treatment-plant.webp",
     features: [
       "Heavy-duty FRP or Epoxy-coated mild steel vessels",
       "Multi-port valve or butterfly valve battery automation",
@@ -129,7 +129,7 @@ export const solutionsData: SolutionItem[] = [
     subtitle: "Zero-Conductivity Ultra-Pure Water for Boilers, Power & Laboratories",
     shortDescription: "Ion exchange SAC/SBA plants delivering mineral-free water with conductivity under 0.5 µS/cm and zero silica for high-pressure boilers.",
     fullDescription: "Demineralisation is vital for industries where even trace dissolved ions cause scale deposition, corrosion, or contamination. Aqua Fresh Technology manufactures Two-Bed and Mixed-Bed DM plants using high-capacity ion exchange resins in corrosion-resistant rubber-lined steel or FRP columns.",
-    image: "/images/pro/dm-plant.jpg",
+    image: "/images/products/dm-demineralization-plant.webp",
     features: [
       "Conductivity below 0.5 µS/cm and silica below 0.02 ppm",
       "Rubber lined steel (MSRL) or heavy-duty composite FRP columns",
@@ -156,7 +156,7 @@ export const solutionsData: SolutionItem[] = [
     subtitle: "Zero-Hardness Water for Steam Boilers, Cooling Towers & Laundries",
     shortDescription: "Industrial ion exchange softeners that completely eliminate calcium and magnesium hardness to protect heating systems.",
     fullDescription: "Aqua Fresh Technology water softeners exchange hardness-causing calcium and magnesium ions with sodium ions. Engineered with high-capacity cation resins, multiport automatic valves, and corrosion-proof brine tanks, our softeners protect equipment against scale buildup.",
-    image: "/images/pro/water-softener-plant.jpg",
+    image: "/images/products/industrial-water-softener-filtration-plant.webp",
     features: [
       "Reduces hardness to commercial zero (< 5 ppm as CaCO3)",
       "Automatic timer or volume-based regeneration multiport valves",
